@@ -1,0 +1,21 @@
+<header class="site-header">
+  <div class="wrapper">
+    <nav class="site-nav">
+      <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+      <div class="trigger menu-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="site-nav-items">
+        {% for link in site.navigation %}
+          {% assign current = nil %}
+          {% if page.url == link.url or page.layout == link.layout %}
+            {% assign current = 'active' %}
+          {% endif %}
+          <a class="page-link {{ current }}" href="{{ link.url | relative_url }}">{{ link.title | escape }}</a>
+        {% endfor %}
+      </div>
+    </nav>
+  </div>
+</header>

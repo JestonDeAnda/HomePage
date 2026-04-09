@@ -1,0 +1,337 @@
+# Publications database - easy to update format
+# Each entry can include: title, authors, venue, year, type, links, image, description
+
+# CCF-A类工作 (一作/通讯)
+- id: civrealm-iclr-2024
+  title: "CivRealm: A Learning and Reasoning Odyssey in Civilization for Decision-Making Agents"
+  authors: "Siyuan Qi, Shuo Chen, Yexin Li, Xiangyu Kong, Junqi Wang, Bangcheng Yang, Pring Wong, Yifan Zhong, Xiaoyuan Zhang, Zhaowei Zhang, Nian Liu, Wei Wang, Yaodong Yang, Song-Chun Zhu"
+  venue: "ICLR 2024 Spotlight"
+  year: 2024
+  type: conference
+  author_type: "共同一作"
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+- id: generalized-belief-transport-neurips-2023
+  title: "Generalized Belief Transport"
+  authors: "Junqi Wang, Pei Wang, Patrick Shafto"
+  venue: "NeurIPS 2023"
+  year: 2023
+  type: conference
+  author_type: "一作"
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+- id: sequential-cooperative-bayesian-icml-2020
+  title: "Sequential Cooperative Bayesian Inference"
+  authors: "Junqi Wang, Pei Wang, Patrick Shafto"
+  venue: "International Conference on Machine Learning (ICML) 2020"
+  year: 2020
+  type: conference
+  author_type: "一作"
+  pages: "10039-10049"
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+- id: role-assignment-safety-alignment-acl-2026
+  title: "Role Assignment is Extraordinarily Effective for Safety Alignment"
+  authors: "Ziheng Zhou, Jiakun Ding, Zhaowei Zhang, Ruosen Gao, Ying Nian Wu, Demetri Terzopoulos, Yipeng Kang, Fangwei Zhong, Junqi Wang"
+  venue: "Association for Computational Linguistics ACL 2026 Findings (通讯)"
+  year: 2026
+  type: conference
+  author_type: "通讯"
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+# CCF-A类工作 (非一作/通讯)
+- id: cooperative-communication-theory-neurips-2020
+  title: "A mathematical theory of cooperative communication"
+  authors: "Pei Wang, Junqi Wang, Pushpi Paranamana, Patrick Shafto"
+  venue: "Conference on Neural Information Processing Systems (NeurIPS) 2020 (Oral)"
+  year: 2020
+  type: conference
+  author_type: "共同一作"
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+- id: llm-values-alignment-acl-2025
+  title: "Are the Values of LLMs Structurally Aligned with Humans? A Causal Perspective"
+  authors: "Yipeng Kang, Junqi Wang, Yexin Li, Mengmeng Wang, Wenming Tu, Quansen Wang, Hengli Li, Tingjun Wu, Xue Feng, Fangwei Zhong, Zilong Zheng"
+  venue: "Association for Computational Linguistics ACL 2025 Findings"
+  year: 2025
+  type: conference
+  author_type: "通讯"
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+- id: cooperative-communication-trends-2022
+  title: "Cooperative communication as belief transport"
+  authors: "Patrick Shafto, Junqi Wang, Pei Wang"
+  venue: "Trends in Cognitive Sciences 25 (10), 826-828"
+  year: 2022
+  type: journal
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+# 其他工作 (一作/通讯)
+- id: social-intelligence-comparison-cogsci-2024
+  title: "Evaluating and Modeling Social Intelligence: A Comparative Study of Human and AI Capabilities"
+  authors: "Junqi Wang, Chunhui Zhang, Jiapeng Li, Yuxi Ma, Lixing Niu, Jiaheng Han, Yujia Peng, Yixin Zhu, Lifeng Fan"
+  venue: "CogSci 2024"
+  year: 2024
+  type: conference
+  author_type: "一作"
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+- id: lossy-data-compression-bigdata-2022
+  title: "Preconditioning Lossy Compression for HPC Scientific Data"
+  authors: "Huizhang Luo, Junqi Wang*, Dan Huang, Qing Liu, Zhenbo Qiao, Mengchu Zhou, Jing Bi, Haitao Yuan, Hong Jiang, Jinzhen Wang, Zhenlu Qin, Scott Klasky"
+  venue: "IEEE Transactions on Big Data (通讯)"
+  year: 2022
+  type: journal
+  author_type: "通讯"
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+- id: optimal-transport-entropy-2023
+  title: "Efficient Discritization of Optimal Transport"
+  authors: "Junqi Wang, Pei Wang, Patrick Shafto"
+  venue: "Entropy 2023, 25(6):839"
+  year: 2023
+  type: journal
+  author_type: "一作"
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+- id: lossless-compression-socc-2021
+  title: "Total Variation Reduction for Lossless Compression of HPC Applications"
+  authors: "Junqi Wang, Huizhang Luo, Yida Li Kenli Li"
+  venue: "IEEE System-on-Chip Conference (SOCC): IEEE SOC HIGH SPEED INTERCONNECT FORUM"
+  year: 2021
+  type: conference
+  author_type: "一作"
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+# 其他工作
+- id: efficient-fine-tuning-infocom-2026
+  title: "Beyond Efficient Fine-tuning: Efficient Hybrid Fine-tuning of CLIP Models Guided by Explainable ViT Attention Map"
+  authors: "Hui Ye, Xuri Ge, Junqi Wang, Junchen Fu, Xin Xin, Zhumin Chen"
+  venue: "Information Processing & Management 2026, 63(4): 104628"
+  year: 2026
+  type: journal
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+- id: zfp-x-ipdps-2023
+  title: "ZFP-X: Accelerating Lossy Floating-Point Compression with Encode Strategy Based on Bit Plane Spatial Prediction"
+  authors: "Bing Lu, Yida Li, Junqi Wang, Huizhang Luo, Kenli Li"
+  venue: "IEEE International Parallel & Distributed Processing Symposium (IPDPS 2023)"
+  year: 2023
+  type: conference
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+- id: lossy-mesh-compression-ipdps-2021
+  title: "zMesh: Exploring Application Characteristics to Improve Lossy Compression Ratio for Adaptive Mesh Refinement"
+  authors: "Huizhang Luo, Junqi Wang, Qing Liu, Jieyang Chen, Scott Klasky, Norbert Podhorszki"
+  venue: "IEEE International Parallel & Distributed Processing Symposium (IPDPS 2021)"
+  year: 2021
+  type: conference
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+- id: update-algebra-infocom-2019
+  title: "Update Algebra: Toward Continuous, Non-Blocking Composition of Network Updates in SDN"
+  authors: "Geng Li, Y. Richard Yang; Franck Le, Yeon-sup Lim, Junqi Wang"
+  venue: "IEEE International Conference on Computer Communications (INFOCOM 2019)"
+  year: 2019
+  type: conference
+  pages: "1081-1089"
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+- id: bcfw-recursion-jhep-2010
+  title: "BCFW recursion relation with nonzero boundary contribution"
+  authors: "Bo Feng, Junqi Wang, Yihong Wang, Zhibai Zhang"
+  venue: "Journal of High Energy Physics (JHEP) 2010:19"
+  year: 2010
+  type: journal
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+# 博士毕业论文
+- id: phd-thesis-2018
+  title: "Forms of homogeneous spherical varieties"
+  authors: "Junqi Wang"
+  venue: "PhD Thesis, Rutgers University"
+  year: 2018
+  type: thesis
+  advisor: "Prof. Yiannis Sakellaridis"
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+# 投稿中工作
+- id: implicit-theory-mind-llm-2025
+  title: "Implicit Theory of Mind in LLM Agent Decision-Making"
+  authors: "Junqi Wang, Shaoyang Cui, Chunhui Zhang, Yuan Zhang, Jinkai Li, Zihao Cao, Qi Liu, Lifeng Fan"
+  venue: "(一作+共同通讯)"
+  year: 2025
+  type: preprint
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+- id: behavior-trajectory-learning-2025
+  title: "Beyond Behavior Fit: Tracing the Internal Mind's Trajectory via Modular Bayesian Inference in Human Category Learning"
+  authors: "Jiong Yang, Hanliang Xie, Junqi Wang, Jiayu Zhan"
+  venue: "(共同通讯)"
+  year: 2025
+  type: preprint
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+- id: bachv-llm-values-2025
+  title: "BACH-V: Bridging Abstract Concrete Human-Values in Large Language Models"
+  authors: "Junyu Zhang, Yipeng Kang, Jiong Guo, Jiayu Zhan, Junqi Wang"
+  venue: "(通讯)"
+  year: 2025
+  type: preprint
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
+
+- id: intrinsic-drives-llm-agents-2025
+  title: "From instructions to Intrinsic Drives: Representation-Level Value Systems for LLM Agents"
+  authors: "Junqi Wang, Xinyu Liao, Xin Li, Zhihong Xu, Jiayu Zhan"
+  venue: ""
+  year: 2025
+  type: preprint
+  author_type: "一作"
+  links:
+    paper: ""
+    code: ""
+    dataset: ""
+    poster: ""
+    video: ""
+  image: ""
+  description: ""
