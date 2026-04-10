@@ -1,22 +1,15 @@
-title: Junqi Wang's Academic Homepage
+title: Junqi Wang
 email: junqi_wang_j@126.com
 description: >-
-  Personal academic website showcasing research, publications, and professional experience.
+  Personal academic website of Junqi Wang - Researcher in Machine Learning, Cognitive Science, and AI Alignment.
 baseurl: ""
-url: "https://your-github-username.github.io/academic-homepage"
+url: "https://your-github-username.github.io"
 
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
 
 markdown: kramdown
-theme: minima
-
-header_pages:
-  - index.md
-  - publications.md
-  - research.md
-  - cv.md
 
 author:
   name: Junqi Wang
@@ -35,3 +28,11 @@ navigation:
 
 # Publications data configuration
 publications_dir: _data/publications
+
+# Exclude unnecessary files
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
