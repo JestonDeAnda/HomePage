@@ -2,7 +2,7 @@ title: Junqi Wang
 email: junqi_wang_j@126.com
 description: >-
   Personal academic website of Junqi Wang - Researcher in Machine Learning, Cognitive Science, and AI Alignment.
-baseurl: ""
+baseurl: "/homepage"
 url: "https://your-github-username.github.io"
 
 plugins:

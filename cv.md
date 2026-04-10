@@ -7,7 +7,7 @@ permalink: /cv/
 # Curriculum Vitae
 
 <div style="margin-bottom: 2rem;">
-  <a href="/assets/files/cv.pdf" class="btn btn--primary" download style="background-color: var(--color-primary); color: white;">
+  <a href="{{ '/assets/files/cv.pdf' | relative_url }}" class="btn btn--primary" download style="background-color: var(--color-primary); color: white;">
     Download Full CV (PDF)
   </a>
 </div>

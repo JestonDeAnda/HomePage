@@ -13,9 +13,9 @@ permalink: /
         <a href="mailto:junqi_wang_j@126.com" style="color: white; text-decoration: underline;">junqi_wang_j@126.com</a>
       </p>
       <div class="hero-links">
-        <a href="/publications/" class="btn btn--primary">Publications</a>
-        <a href="/research/" class="btn btn--secondary">Research</a>
-        <a href="/cv/" class="btn btn--secondary">CV</a>
+        <a href="{{ '/publications/' | relative_url }}" class="btn btn--primary">Publications</a>
+        <a href="{{ '/research/' | relative_url }}" class="btn btn--secondary">Research</a>
+        <a href="{{ '/cv/' | relative_url }}" class="btn btn--secondary">CV</a>
       </div>
     </div>
     <div class="hero-avatar">
@@ -37,7 +37,7 @@ permalink: /
   </div>
   <div class="stat-card">
     <div class="stat-number">10+</div>
-    <div class="stat-label">CCF-A Papers</div>
+    <div class="stat-label">Top-tier Papers</div>
   </div>
   <div class="stat-card">
     <div class="stat-number">6+</div>
