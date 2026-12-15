@@ -7,24 +7,34 @@ permalink: /cv/
 # Curriculum Vitae
 
 <div style="margin-bottom: 2rem;">
-  <a href="{{ '/assets/files/cv.pdf' | relative_url }}" class="btn btn--primary" download style="background-color: var(--color-primary); color: white;">
-    Download Full CV (PDF)
-  </a>
+  <button type="button" onclick="window.print()" class="btn btn--primary" style="background-color: var(--color-primary); color: white;">
+    Print / Save CV as PDF
+  </button>
 </div>
 
 ## Contact Information
 
 <div class="card">
   <div class="social-links">
-    <a href="mailto:junqi_wang_j@126.com" class="social-link">
-      <span>junqi_wang_j@126.com</span>
+    <a href="mailto:{{ site.author.email }}" class="social-link">
+      <span>{{ site.author.email }}</span>
     </a>
-    <a href="https://linkedin.com/in/junqi-wang" class="social-link" target="_blank" rel="noopener">
-      <span>LinkedIn</span>
+    <a href="{{ site.openreview }}" class="social-link" target="_blank" rel="noopener">
+      <span>OpenReview</span>
     </a>
-    <a href="https://scholar.google.com/" class="social-link" target="_blank" rel="noopener">
+    <a href="https://github.com/{{ site.github_username }}" class="social-link" target="_blank" rel="noopener">
+      <span>GitHub</span>
+    </a>
+    {% if site.google_scholar and site.google_scholar != "" %}
+    <a href="{{ site.google_scholar }}" class="social-link" target="_blank" rel="noopener">
       <span>Google Scholar</span>
     </a>
+    {% endif %}
+    {% if site.linkedin and site.linkedin != "" %}
+    <a href="{{ site.linkedin }}" class="social-link" target="_blank" rel="noopener">
+      <span>LinkedIn</span>
+    </a>
+    {% endif %}
   </div>
   <p style="margin-top: 1rem; color: var(--color-text-light);">Location: Beijing, China</p>
 </div>

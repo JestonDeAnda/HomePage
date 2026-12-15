@@ -5,8 +5,11 @@
     </div>
     <div class="footer-links">
       <a href="mailto:{{ site.author.email }}">Email</a>
-      <a href="https://scholar.google.com/" target="_blank" rel="noopener">Google Scholar</a>
-      <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+      <a href="{{ site.openreview }}" target="_blank" rel="noopener">OpenReview</a>
+      <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">GitHub</a>
+      {% if site.google_scholar and site.google_scholar != "" %}
+      <a href="{{ site.google_scholar }}" target="_blank" rel="noopener">Google Scholar</a>
+      {% endif %}
     </div>
   </div>
 </footer>

@@ -3,7 +3,7 @@ email: junqi_wang_j@126.com
 description: >-
   Personal academic website of Junqi Wang - Researcher in Machine Learning, Cognitive Science, and AI Alignment.
 baseurl: "/homepage"
-url: "https://your-github-username.github.io"
+url: "https://jestondeanda.github.io"
 
 plugins:
   - jekyll-feed
@@ -15,6 +15,13 @@ author:
   name: Junqi Wang
   email: junqi_wang_j@126.com
 
+# Profile links
+github_username: JestonDeAnda
+openreview: "https://openreview.net/profile?id=~Junqi_Wang1"
+# Set your personal Google Scholar / LinkedIn profile URLs here when ready:
+google_scholar: ""
+linkedin: ""
+
 # Custom navigation
 navigation:
   - title: Home
@@ -25,9 +32,6 @@ navigation:
     url: /research/
   - title: CV
     url: /cv/
-
-# Publications data configuration
-publications_dir: _data/publications
 
 # Exclude unnecessary files
 exclude:
